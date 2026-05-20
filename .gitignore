@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+libspline
+libspline.*
+test_spline
+*.exe
+
+# Backup and temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.log
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local assistant cache
+.claude/
